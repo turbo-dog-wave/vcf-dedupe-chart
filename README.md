@@ -1,0 +1,1 @@
+Deduplicates vCard entries streamed via stdin with zero external dependencies and draws a minimal ASCII chart of unique versus duplicate contacts.
